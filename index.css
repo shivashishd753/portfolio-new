@@ -1,0 +1,72 @@
+body{
+    background-color: #0A2A43 ;
+    /* text-decoration: aliceblue; */
+    height: 100vh;
+}
+.hero{
+    display: flex;
+    justify-content: space-evenly;
+    width: 450px;
+    position: relative;
+    left: 950px;
+    font-size: 20px;
+    top:-110px ;
+    cursor: pointer;
+}
+:hover.abcd{
+    color: red;
+    /* transition:  2s ease-out 1s; */
+}
+#img{
+    position: relative;
+    width: 500px;
+    height: 500px;
+    left: 900px;
+    top: -290px;
+    border-radius: 500px;
+}
+#bdy{
+    color: aliceblue;
+}
+#pftl{
+    position: relative;
+    top: 120px;
+    left: 50px;
+}
+#him{
+    padding: 0px;
+}
+.cv{
+    position: relative;
+    top: -380px;
+    background-color: #67b4cb;
+    left: -400px;
+    transition: 0.25s ease-out ;
+    cursor: pointer ;
+}
+:hover.cv{
+    background-color: #00C3FF;
+    /* font-size: 35px; */
+}
+#prgh{
+    font-size: 20px;
+}
+.icons{
+    font-size: 30px;
+    color: #fffff3;
+    position: relative;
+    top: -500px;
+    left: 20px;
+    /* transition: 0.25s ease-out ; */
+}
+.icon1{
+    transition: 0.25s ease-out ;
+    /* color: blue; */
+    color: white;
+}
+:hover.icon1{
+    /* color: #0A2A43; */
+    /* transition: ease-out; */
+    font-size: 35px;
+    text-shadow:1px 1px 5px white ;
+}
